@@ -1,16 +1,49 @@
-# React + Vite
+# Task List (مهامي)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple task manager built with React. Add, edit, delete and complete tasks, filter them by status, and keep them saved between visits.
 
-Currently, two official plugins are available:
+**Live demo:** https://sarah-react-todo-app.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add, edit and delete tasks
+- Mark tasks as completed or not completed
+- Filter tasks: all, completed, not completed
+- Confirmation dialog before deleting a task
+- Success alerts after every action
+- Tasks are saved in the browser, so they stay after a refresh
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built with
 
-## Expanding the ESLint configuration
+- React (function components and hooks)
+- Vite
+- Material UI (MUI)
+- Context API for shared state
+- `useState` and `useEffect`
+- `localStorage` for saving tasks
+- Netlify for deployment
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## What I practiced
+
+- Managing state with `useState` and sharing it with Context
+- Splitting the UI into small reusable components
+- Updating arrays immutably with `map`, `filter` and the spread operator
+- Syncing state with `localStorage` using `useEffect`
+- Building and deploying a React app
+
+## Run it locally
+
+Requires Node.js 20.19 or newer.
+
+```bash
+git clone https://github.com/SarahStars/sarah-react-todo-app.git
+cd sarah-react-todo-app
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173 in your browser.
+
+## Author
+
+Sarah — [GitHub](https://github.com/SarahStars)
